@@ -9,6 +9,8 @@
 
 An interactive computational laboratory investigating whether, when and why advanced AI models provide predictive advantages over conventional forecasting methods.
 
+**[Download the executed reference edition (PDF, 81 pages)](results/D4B_Time_Series_Forecasting_v3_4_Executed_Reference.pdf)**
+
 ### Getting started
 
 1. Click **Open in Colab** above.
