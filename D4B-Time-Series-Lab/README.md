@@ -15,7 +15,7 @@ An interactive computational laboratory investigating whether, when and why adva
 2. Select a CPU runtime.
 3. Select **Runtime > Run all**.
 
-The datasets and pretrained model are downloaded automatically once the Zenodo archive is published. No dedicated GPU is required.
+The datasets and pretrained model are downloaded automatically from their public repositories. No dedicated GPU is required.
 
 ### What you will explore
 
